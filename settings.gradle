@@ -1,0 +1,34 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        jcenter()
+        maven { url "https://jitpack.io" }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        jcenter()
+        maven { url 'https://android-sdk.is.com/'}
+        maven { url "https://jitpack.io" }
+    }
+}
+
+rootProject.name = "MaterialX"
+include ':main'
+include ':screens'
+include ':templates:template-taxi'
+include ':templates:template-mailbox'
+include ':templates:template-news'
+include ':templates:template-social'
+include ':templates:template-shop'
+include ':templates:template-messenger'
+include ':templates:template-recipe'
+include ':templates:template-music'
+include ':templates:template-chat'
+include ':templates:template-travel'
+include ':templates:template-insta'
